@@ -99,3 +99,7 @@ Only re-sign apps that you own or have permission to re-sign, and follow the ter
 ## Credits
 
 Signing is built on [apple-codesign](https://crates.io/crates/apple-codesign). The window uses [native-windows-gui](https://crates.io/crates/native-windows-gui).
+
+## License
+
+Free to use, change and share under the [MIT License](LICENSE).

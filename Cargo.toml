@@ -2,6 +2,7 @@
 name = "ipa-resigner"
 version = "1.0.0"
 edition = "2021"
+license = "MIT"
 description = "Re-sign iOS IPA files on Windows with your own certificate and provisioning profile"
 default-run = "IPA-Resigner"
 
