@@ -23,7 +23,7 @@
 
 ## How to use it
 
-Download the ZIP from [Releases](https://github.com/aamershahzad2/ipa-resigner/releases), unpack it and start `IPA-Resigner.exe`. There is nothing to install. You can also [build it from source](#build-from-source).
+Download `IPA-Resigner.exe` from [Releases](https://github.com/aamershahzad2/ipa-resigner/releases) and start it. There is nothing to install. You can also [build it from source](#build-from-source).
 
 ### 1. Choose your files
 
@@ -66,7 +66,7 @@ Windows SmartScreen may warn when you first start the program, because the progr
 
 ## Command line
 
-`ipa-resigner-cli` does the same for build scripts:
+`ipa-resigner-cli` does the same for build scripts. It is in the ZIP on the [Releases](https://github.com/aamershahzad2/ipa-resigner/releases) page:
 
 ```bat
 set IPA_P12_PASSWORD=your-password
