@@ -23,7 +23,7 @@
 
 ## How to use it
 
-Start `IPA-Resigner.exe`. To get it, see [Build from source](#build-from-source).
+Download the ZIP from [Releases](https://github.com/aamershahzad2/ipa-resigner/releases), unpack it and start `IPA-Resigner.exe`. There is nothing to install. You can also [build it from source](#build-from-source).
 
 ### 1. Choose your files
 
