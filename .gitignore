@@ -1,0 +1,8 @@
+/target
+# Never commit signing material or apps
+*.p12
+*.pfx
+*.key
+*.pem
+*.mobileprovision
+*.ipa
