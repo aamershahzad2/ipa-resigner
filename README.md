@@ -4,6 +4,11 @@
 
 <p align="center">Re-sign iOS apps on Windows with your own certificate and provisioning profile. No Mac needed.</p>
 
+<p align="center">
+  <a href="https://github.com/aamershahzad2/ipa-resigner/releases/download/v1.0.0/IPA-Resigner.exe"><img src="docs/download.svg" width="300" alt="Download for Windows"></a><br>
+  <sub>Version 1.0.0 · 64-bit Windows · 23 MB · no installation</sub>
+</p>
+
 <p align="center"><img src="docs/3-done.png" width="700" alt="IPA Re-signer after re-signing an app"></p>
 
 ## What it does
@@ -21,9 +26,15 @@
 | **Certificate (`.p12`)** and its password | Your Apple development or distribution certificate, exported with its private key |
 | **Provisioning profile (`.mobileprovision`)** | [Apple Developer account](https://developer.apple.com/account/resources/profiles/list), created with that same certificate |
 
-## How to use it
+## Download and start
 
-Download `IPA-Resigner.exe` from [Releases](https://github.com/aamershahzad2/ipa-resigner/releases) and start it. There is nothing to install. You can also [build it from source](#build-from-source).
+1. Download **[IPA-Resigner.exe](https://github.com/aamershahzad2/ipa-resigner/releases/download/v1.0.0/IPA-Resigner.exe)**.
+2. Double-click it to start. There is nothing to install.
+3. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**. This appears because the program is not code-signed.
+
+All versions are on the [Releases page](https://github.com/aamershahzad2/ipa-resigner/releases). You can also [build it from source](#build-from-source).
+
+## How to use it
 
 ### 1. Choose your files
 
@@ -62,11 +73,9 @@ Install the new IPA the way you normally do, for example with Apple Devices, App
 | Encrypted by the App Store | Apps downloaded from the App Store cannot be re-signed. Use an IPA from your own build |
 | The profile does not allow … ; removed | That capability (push, app groups, iCloud and so on) will not work until it is enabled for the App ID and the profile is created again |
 
-Windows SmartScreen may warn when you first start the program, because the program itself is not code-signed.
-
 ## Command line
 
-`ipa-resigner-cli` does the same for build scripts. It is in the ZIP on the [Releases](https://github.com/aamershahzad2/ipa-resigner/releases) page:
+`ipa-resigner-cli` does the same for build scripts. To get it, [build it from source](#build-from-source):
 
 ```bat
 set IPA_P12_PASSWORD=your-password
